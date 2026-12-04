@@ -1,0 +1,6 @@
+{
+  "name": "Seva Manob Foundation — Humanitarian Volunteer Portal",
+  "description": "Mobile-first humanitarian organization portal featuring centralized branding config, card-based member directory, transparent fund and expense ledger, independent national registration, bKash/Nagad/Rocket auto-verified subscriptions, and IP-tracked admin session limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
